@@ -1,6 +1,5 @@
 # C++ Engineering Projects
 
-This repository serves as a showcase of my technical progression in C++, focusing on clean code, modular design, and efficient software engineering practices.
 
 ## Overview
 These projects are inspired by the [Flexiple C++ Projects Roadmap](https://flexiple.com/c-plus-plus/projects), which provides a structured approach to mastering fundamental and advanced C++ concepts.
